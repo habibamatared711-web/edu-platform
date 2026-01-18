@@ -1,0 +1,224 @@
+/* =========================================================
+   Admin Pages Styles (CLEAN)
+   Used in:
+   - add_teacher.php
+   - manage_subscriptions.php
+   - subject_students.php
+========================================================= */
+
+
+/* =========================
+   1) Forms Layout
+========================= */
+.edu-form { width: 100%; }
+
+.form-grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+}
+
+.form-actions{
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+/* labels */
+.edu-form label{
+  display: block;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+/* =========================
+   2) Inputs (Use edu-theme tokens)
+   IMPORTANT: avoid undefined vars (card-bg/text-main)
+========================= */
+.edu-form input,
+.edu-form select,
+.edu-form textarea{
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 12px;
+
+  /* نفس شكل المنصة */
+  border: 1px solid rgba(148,163,184,.25);
+  background: rgba(8,12,24,.55);      /* نفس إحساس input في الدارك */
+  color: var(--text, #e5e7eb);
+
+  transition: border .2s, box-shadow .2s, background .2s;
+  -webkit-text-fill-color: var(--text, #e5e7eb); /* Chrome */
+}
+
+.edu-form input:focus,
+.edu-form select:focus,
+.edu-form textarea:focus{
+  outline: none;
+  border-color: var(--primary, #38bdf8);
+  box-shadow: 0 0 0 2px rgba(56,189,248,.25);
+}
+
+/* =========================
+   3) Light mode inputs
+========================= */
+body.light-surface .edu-form input,
+body.light-surface .edu-form select,
+body.light-surface .edu-form textarea{
+  background: #fff;
+  border-color: #e5e7eb;
+  color: #1f2937;
+  -webkit-text-fill-color: #1f2937;
+}
+
+
+/* =========================
+   4) Alerts
+========================= */
+.alert{
+  padding: 12px 14px;
+  border-radius: 14px;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+.alert.ok{
+  background: rgba(34,197,94,.15);
+  color: #22c55e;
+  border: 1px solid rgba(34,197,94,.25);
+}
+
+.alert.danger{
+  background: rgba(239,68,68,.15);
+  color: #ef4444;
+  border: 1px solid rgba(239,68,68,.25);
+}
+
+body.light-surface .alert.ok{ background: #ecfdf5; color: #166534; }
+body.light-surface .alert.danger{ background: #fef2f2; color: #991b1b; }
+
+
+/* =========================
+   5) Admin Cards clickable
+========================= */
+.card-link{
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+  transition: transform .2s, border-color .2s, box-shadow .2s;
+}
+
+.card-link:hover{
+  transform: translateY(-2px);
+  border-color: rgba(56,189,248,.35);
+  box-shadow: 0 10px 30px rgba(0,0,0,.25);
+}
+
+body.light-surface .card-link:hover{
+  border-color: rgba(59,130,246,.25);
+  box-shadow: 0 10px 30px rgba(0,0,0,.08);
+}
+
+
+/* =========================
+   6) Tables (Admin)
+========================= */
+.table-wrap{ overflow-x: auto; border-radius: 16px; }
+
+.edu-table{
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 720px;
+}
+
+.edu-table thead{ background: rgba(148,163,184,.15); }
+
+.edu-table th,
+.edu-table td{
+  padding: 12px 14px;
+  text-align: center;
+}
+
+.edu-table tbody tr{ border-bottom: 1px solid rgba(148,163,184,.15); }
+.edu-table tbody tr:hover{ background: rgba(56,189,248,.08); }
+
+body.light-surface .edu-table thead{ background: #f1f5f9; }
+body.light-surface .edu-table tbody tr:hover{ background: #f8fafc; }
+
+
+/* =========================
+   7) Search
+========================= */
+.admin-search{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.admin-search input{ flex: 1; }
+
+
+/* =========================
+   8) Helpers
+========================= */
+.badge.ok{
+  background: rgba(34,197,94,.15);
+  color: #22c55e;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+body.light-surface .badge.ok{
+  background: #dcfce7;
+  color: #166534;
+}
+
+
+/* =========================================================
+   9) FIX: Dark Mode input text "turns black" on hover/focus
+   - minimal & safe, without changing theme colors
+========================================================= */
+body:not(.light-surface) .edu-form input,
+body:not(.light-surface) .edu-form select,
+body:not(.light-surface) .edu-form textarea{
+  color: var(--text, #e5e7eb) !important;
+  -webkit-text-fill-color: var(--text, #e5e7eb) !important;
+}
+
+body:not(.light-surface) .edu-form input:hover,
+body:not(.light-surface) .edu-form input:focus,
+body:not(.light-surface) .edu-form input:active,
+body:not(.light-surface) .edu-form select:hover,
+body:not(.light-surface) .edu-form select:focus,
+body:not(.light-surface) .edu-form textarea:hover,
+body:not(.light-surface) .edu-form textarea:focus{
+  color: var(--text, #e5e7eb) !important;
+  -webkit-text-fill-color: var(--text, #e5e7eb) !important;
+  filter: none !important;
+  opacity: 1 !important;
+}
+
+/* placeholder واضح */
+body:not(.light-surface) .edu-form input::placeholder,
+body:not(.light-surface) .edu-form textarea::placeholder{
+  color: #94a3b8 !important;
+  opacity: 1 !important;
+}
+
+/* النص التوضيحي */
+body:not(.light-surface) .edu-form small,
+body:not(.light-surface) .muted{
+  color: #9ca3af !important;
+  opacity: 1 !important;
+}
+
+/* ✅ FIX: Chrome autofill (ده سبب السواد غالبًا) */
+body:not(.light-surface) input:-webkit-autofill,
+body:not(.light-surface) input:-webkit-autofill:hover,
+body:not(.light-surface) input:-webkit-autofill:focus{
+  -webkit-text-fill-color: var(--text, #e5e7eb) !important;
+  transition: background-color 9999s ease-in-out 0s;
+  box-shadow: 0 0 0px 1000px rgba(8,12,24,.55) inset !important;
+  border: 1px solid rgba(148,163,184,.25) !important;
+}

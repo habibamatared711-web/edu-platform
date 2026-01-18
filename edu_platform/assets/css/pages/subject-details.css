@@ -1,0 +1,16 @@
+/* =========================================================
+   Subject Details Page Styles (Only)
+========================================================= */
+
+/* قفل الدرس شكله يبقى واضح أكتر */
+.locked-item{
+  opacity: .85;
+}
+.locked-item .lesson-title i{
+  color: rgba(239,68,68,.85);
+}
+
+/* لو عايز lesson-actions تبقى دايمًا في النص */
+.lesson-actions{
+  justify-content: center;
+}

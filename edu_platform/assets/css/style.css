@@ -1,0 +1,48 @@
+/* assets/css/style.css */
+:root {
+    --primary-bg: #212529; /* لون الشريط الجانبي */
+    --accent-color: #0d6efd; /* اللون الأساسي للأزرار */
+    --light-bg: #f8f9fa;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: var(--light-bg);
+}
+
+.wrapper {
+    display: flex;
+    align-items: stretch;
+}
+
+#sidebar {
+    min-width: 260px;
+    max-width: 260px;
+    background: var(--primary-bg);
+    color: #fff;
+    min-height: 100vh;
+}
+
+#sidebar .sidebar-header {
+    padding: 25px;
+    background: #1a1d20;
+    text-align: center;
+}
+
+#sidebar ul li a {
+    padding: 15px 25px;
+    display: block;
+    color: #adb5bd;
+    text-decoration: none;
+    border-bottom: 1px solid #2c3034;
+}
+
+#sidebar ul li a:hover {
+    background: #2c3034;
+    color: #fff;
+}
+
+#content {
+    width: 100%;
+    padding: 30px;
+}

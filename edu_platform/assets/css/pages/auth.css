@@ -1,0 +1,124 @@
+/* =========================================================
+   Auth Pages (Login / Register) - Only
+   File: assets/css/pages/auth.css
+========================================================= */
+
+.auth-page{
+  display: flex;
+  justify-content: center;
+  padding-top: 18px;
+}
+
+.auth-card{
+  width: min(520px, 100%);
+  border-radius: 24px;
+  padding: 22px;
+  border: 1px solid rgba(148,163,184,.18);
+  background: rgba(15,23,42,.52);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 18px 50px rgba(0,0,0,.28);
+}
+
+.auth-head{
+  text-align: center;
+  margin-bottom: 14px;
+}
+.auth-head h1{
+  margin: 0;
+  font-weight: 1000;
+  font-size: 34px;
+}
+.auth-head p{
+  margin: 6px 0 0;
+}
+
+/* form layout */
+.auth-form{
+  display: grid;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.auth-form label{
+  font-weight: 900;
+  color: rgba(226,232,240,.92);
+  margin-top: 8px;
+}
+
+/* input wrapper */
+.auth-form .input{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 14px;
+  padding: 12px 14px;
+  border: 1px solid rgba(148,163,184,.20);
+  background: rgba(2,6,23,.30);
+}
+
+.auth-form .input i{
+  opacity: .85;
+}
+
+.auth-form .input input{
+  width: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: rgba(226,232,240,.95);
+  font-size: 15px;
+}
+
+.auth-form .input input::placeholder{
+  color: rgba(226,232,240,.55);
+}
+
+/* buttons */
+.w-100{ width:100%; }
+.center{ text-align:center; }
+.mt-12{ margin-top:12px; }
+
+.auth-form .link{
+  color: rgba(56,189,248,1);
+  text-decoration: none;
+  font-weight: 900;
+}
+.auth-form .link:hover{
+  text-decoration: underline;
+}
+
+/* alert style (لو عندك alert عام في theme هيمشي، دي بس تعزيز) */
+.auth-card .alert{
+  margin-top: 10px;
+}
+
+/* =========================
+   Light Mode (Creamy)
+========================= */
+body.light-surface .auth-card{
+  background: #fffdfa;
+  border-color: rgba(15,23,42,.10);
+  box-shadow: 0 18px 45px rgba(15,23,42,.10);
+}
+
+body.light-surface .auth-head h1{
+  color: #1f2937;
+}
+
+body.light-surface .auth-head p,
+body.light-surface .auth-form label{
+  color: #475569 !important;
+}
+
+body.light-surface .auth-form .input{
+  background: #f7f5ef;
+  border-color: rgba(15,23,42,.10);
+}
+
+body.light-surface .auth-form .input input{
+  color: #0f172a;
+}
+
+body.light-surface .auth-form .input input::placeholder{
+  color: rgba(15,23,42,.45);
+}
